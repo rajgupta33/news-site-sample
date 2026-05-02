@@ -2,317 +2,563 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>OMBRÉ BY AYUSHI - Handcrafted Elegance</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Wire - See The News. Don't Read It.</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- HERO SECTION -->
-    <div class="hero">
-        <img src="hero section background.png" alt="Ombre Hero Background" class="hero-bg-img">
-        <div class="hero-overlay"></div>
-        
-        <header class="navbar">
-            <button class="mobile-menu-toggle" aria-label="Open Menu">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="3" y1="12" x2="21" y2="12"></line>
-                    <line x1="3" y1="6" x2="21" y2="6"></line>
-                    <line x1="3" y1="18" x2="21" y2="18"></line>
-                </svg>
-            </button>
-            <nav class="nav-left">
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-left">
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+                <div class="logo">
+                    <div class="logo-text">WATCH WIRE</div>
+                    <div class="logo-subtext">SEE THE NEWS. DON'T READ IT.</div>
+                </div>
+            </div>
+            
+            <nav class="desktop-nav">
                 <ul>
-                    <li><a href="#collections">COLLECTION</a></li>
-                    <li><a href="#custom-experience">CUSTOMISE</a></li>
-                    <li><a href="#story">ABOUT US</a></li>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Latest</a></li>
+                    <li><a href="#">India</a></li>
+                    <li><a href="#">World</a></li>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">Tech</a></li>
+                    <li><a href="#">Markets</a></li>
+                    <li><a href="#">Sports</a></li>
+                    <li><a href="#">Entertainment</a></li>
                 </ul>
             </nav>
-            <div class="logo">
-                <a href="#"><img src="logo.png" alt="Ombré by Ayushi Logo"></a>
+            
+            <div class="header-right">
+                <button class="icon-btn search-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <span class="desktop-only">Search</span>
+                </button>
+                <button class="icon-btn bell-btn desktop-only">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                </button>
+                <button class="sign-in-btn desktop-only">Sign In</button>
             </div>
-            <nav class="nav-right">
-                <ul>
-                    <li><a href="#lookbook">STUDIO</a></li>
-                    <li><a href="#instagram">JOURNAL</a></li>
-                </ul>
-            </nav>
-            <div class="nav-icons">
-                <a href="#" aria-label="Account" class="desktop-only">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                        <circle cx="12" cy="7" r="4"></circle>
-                    </svg>
-                </a>
-                <a href="#" aria-label="Cart">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-                        <line x1="3" y1="6" x2="21" y2="6"></line>
-                        <path d="M16 10a4 4 0 0 1-8 0"></path>
-                    </svg>
-                </a>
-            </div>
-        </header>
-
-        <!-- Mobile Dropdown Menu -->
-        <div class="mobile-dropdown" id="mobile-menu">
-            <button class="close-menu" aria-label="Close Menu">&times;</button>
-            <ul class="mobile-nav-links">
-                <li><a href="#collections">COLLECTION</a></li>
-                <li><a href="#custom-experience">CUSTOMISE</a></li>
-                <li><a href="#story">ABOUT US</a></li>
-                <li><a href="#lookbook">STUDIO</a></li>
-                <li><a href="#instagram">JOURNAL</a></li>
-                <li><a href="#contact">CONTACT</a></li>
-            </ul>
         </div>
 
-        <!-- Vertical Slider Navigation -->
-        <div class="vertical-nav">
-            <span class="active">01</span>
-            <div class="line"></div>
-            <span>03</span>
+        <!-- Mobile Categories -->
+        <div class="mobile-categories mobile-only">
+            <button class="cat-pill active">Latest</button>
+            <button class="cat-pill">India</button>
+            <button class="cat-pill">World</button>
+            <button class="cat-pill">Business</button>
+            <button class="cat-pill">Tech</button>
+            <button class="cat-pill">Sports</button>
         </div>
+    </header>
 
-        <main class="hero-content">
-            <div class="subheader-wrap">
-                <span class="text">HANDCRAFTED<br class="mobile-br"> WITH LOVE</span>
-                <span class="line"></span>
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <!-- Left Info Content -->
+            <div class="hero-info">
+                <span class="tag-top-story">TOP STORY</span>
+                <h1 class="hero-title">Markets Rally as Inflation Cools Down Across Major Economies</h1>
+                <p class="hero-description">Global markets surge after key inflation data shows signs of slowdown, boosting investor confidence worldwide.</p>
+                <div class="hero-actions">
+                    <button class="play-text-btn">
+                        <span class="play-icon-small">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        </span>
+                        Watch Full Story
+                    </button>
+                    <span class="duration-text desktop-only">02:45</span>
+                    <span class="badge category mobile-only" style="margin-left: auto;">BUSINESS</span>
+                </div>
+                
+                <!-- Mobile Slider Dots -->
+                <div class="slider-dots mobile-only">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
             </div>
-            <h1 class="main-title">Handcrafted<br>Elegance</h1>
-            <h2 class="sub-title">For the Modern & Traditional Woman</h2>
-            <div class="description-container">
-                <p class="description">
-                    Timeless designs. Finest fabrics.<br>
-                    Made for your most special moments.
-                </p>
+
+            <!-- Mobile Main Video (moves to top on mobile via CSS grid/flex order) -->
+            <div class="hero-main-video">
+                <div class="video-container">
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80" alt="Bull Market" class="video-thumbnail">
+                    <div class="video-overlay">
+                        <div class="video-badges top-left">
+                            <span class="badge live"><span class="dot-live"></span>LIVE</span>
+                            <span class="badge views"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg> 24.6K</span>
+                        </div>
+                        <button class="play-center">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white" style="margin-left:4px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        </button>
+                        <div class="video-badges bottom-left desktop-only">
+                            <span class="badge category">BUSINESS</span>
+                        </div>
+                        <div class="video-badges bottom-right">
+                            <span class="badge duration">02:45</span>
+                        </div>
+                    </div>
+                </div>
             </div>
+
+            <!-- Desktop Up Next Sidebar -->
+            <div class="hero-sidebar desktop-only">
+                <div class="sidebar-list">
+                    <div class="sidebar-item">
+                        <div class="sidebar-thumb">
+                            <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=300&q=80" alt="SpaceX">
+                            <button class="play-small"><svg width="10" height="10" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                            <span class="duration-small">01:15</span>
+                        </div>
+                        <div class="sidebar-info">
+                            <span class="category-text tech">TECH</span>
+                            <h4>SpaceX Launches New Satellite Internet Mission</h4>
+                            <div class="meta">2h ago &bull; 12.4K views</div>
+                        </div>
+                    </div>
+                    <div class="sidebar-item">
+                        <div class="sidebar-thumb">
+                            <img src="https://images.unsplash.com/photo-1532375810565-92bc03598506?auto=format&fit=crop&w=300&q=80" alt="India">
+                            <button class="play-small"><svg width="10" height="10" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                            <span class="duration-small">01:05</span>
+                        </div>
+                        <div class="sidebar-info">
+                            <span class="category-text india">INDIA</span>
+                            <h4>New Education Policy Reforms Announced</h4>
+                            <div class="meta">3h ago &bull; 8.7K views</div>
+                        </div>
+                    </div>
+                    <div class="sidebar-item">
+                        <div class="sidebar-thumb">
+                            <img src="https://images.unsplash.com/photo-1529107336181-e2cca851080e?auto=format&fit=crop&w=300&q=80" alt="Protests">
+                            <button class="play-small"><svg width="10" height="10" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                            <span class="duration-small">02:08</span>
+                        </div>
+                        <div class="sidebar-info">
+                            <span class="category-text world">WORLD</span>
+                            <h4>Mass Protests Erupt in Several European Cities</h4>
+                            <div class="meta">5h ago &bull; 9.3K views</div>
+                        </div>
+                    </div>
+                    <div class="sidebar-item">
+                        <div class="sidebar-thumb">
+                            <img src="https://images.unsplash.com/photo-1603898037225-bf4489c4ce8c?auto=format&fit=crop&w=300&q=80" alt="Apple">
+                            <button class="play-small"><svg width="10" height="10" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                            <span class="duration-small">01:30</span>
+                        </div>
+                        <div class="sidebar-info">
+                            <span class="category-text tech">TECH</span>
+                            <h4>Apple Unveils Next-Gen iPhone 16 Series</h4>
+                            <div class="meta">6h ago &bull; 7.1K views</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="view-all-container">
+                    <a href="#" class="view-all-link">View All Videos &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Now -->
+        <section class="video-row-section">
+            <div class="section-header">
+                <div class="header-left-title">
+                    <div class="red-line"></div>
+                    <h2>Trending Now</h2>
+                </div>
+                <div class="header-right-controls">
+                    <div class="tabs desktop-only">
+                        <button class="tab active">All</button>
+                        <button class="tab">Videos</button>
+                        <button class="tab">Live</button>
+                    </div>
+                    <a href="#" class="view-all-link mobile-only">View All &rarr;</a>
+                </div>
+            </div>
+
+            <div class="video-cards-wrapper">
+                <div class="video-cards-container">
+                    <!-- Card 1 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=400&q=80" alt="Sports">
+                            <span class="duration-small">01:40</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text sports">SPORTS</span>
+                            <h3>India Clinches Thrilling Win in Last Over</h3>
+                            <div class="meta">1h ago &bull; 6.4K views</div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=400&q=80" alt="Business">
+                            <span class="duration-small">02:10</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text business">BUSINESS</span>
+                            <h3>Tata Group Invests $2B in Green Energy Projects</h3>
+                            <div class="meta">2h ago &bull; 5.7K views</div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=400&q=80" alt="Tech">
+                            <span class="duration-small">01:25</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text tech">TECH</span>
+                            <h3>OpenAI Launches New AI Model 'GPT-5'</h3>
+                            <div class="meta">3h ago &bull; 8.2K views</div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1506501139174-099022df5260?auto=format&fit=crop&w=400&q=80" alt="World">
+                            <span class="duration-small">02:05</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text world">WORLD</span>
+                            <h3>Ceasefire Talks Resume Amid Ongoing Conflict</h3>
+                            <div class="meta">4h ago &bull; 6.1K views</div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=400&q=80" alt="Entertainment">
+                            <span class="duration-small">01:35</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text entertainment">ENTERTAINMENT</span>
+                            <h3>Upcoming Movies Breaking Box Office Records</h3>
+                            <div class="meta">5h ago &bull; 4.3K views</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Next Button for desktop horizontal scroll -->
+                <button class="scroll-next-btn desktop-only">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M9 18l6-6-6-6"></path></svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Quick Watch -->
+        <section class="video-row-section">
+            <div class="section-header">
+                <div class="header-left-title">
+                    <div class="red-line"></div>
+                    <h2>Watch in 60 Seconds</h2>
+                </div>
+                <div class="header-right-controls">
+                    <a href="#" class="view-all-link">Explore Quick News &rarr;</a>
+                </div>
+            </div>
+
+            <div class="video-cards-wrapper">
+                <div class="video-cards-container">
+                    <!-- QW 1 -->
+                    <div class="qw-card">
+                        <img src="https://images.unsplash.com/photo-1616035227748-0245a49931b2?auto=format&fit=crop&w=300&q=80" alt="Fuel Prices">
+                        <div class="qw-overlay">
+                            <h4>Why Fuel Prices Are Rising Again</h4>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                    </div>
+                    <!-- QW 2 -->
+                    <div class="qw-card">
+                        <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=300&q=80" alt="Stock Market">
+                        <div class="qw-overlay">
+                            <h4>What Just Happened in the Stock Market</h4>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                    </div>
+                    <!-- QW 3 -->
+                    <div class="qw-card">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=300&q=80" alt="Tech Announcements">
+                        <div class="qw-overlay">
+                            <h4>3 Big Tech Announcements Today</h4>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                    </div>
+                    <!-- QW 4 -->
+                    <div class="qw-card">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=300&q=80" alt="Global News">
+                        <div class="qw-overlay">
+                            <h4>One-Minute Global News Roundup</h4>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Videos -->
+        <section class="video-row-section">
+            <div class="section-header">
+                <div class="header-left-title">
+                    <div class="red-line"></div>
+                    <h2>Latest Videos</h2>
+                </div>
+                <div class="header-right-controls">
+                    <div class="tabs">
+                        <button class="tab active" style="padding: 4px 12px; font-size: 12px;">All</button>
+                        <button class="tab" style="padding: 4px 12px; font-size: 12px;">Videos</button>
+                        <button class="tab" style="padding: 4px 12px; font-size: 12px;">Live</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-cards-wrapper">
+                <div class="video-cards-container">
+                    <!-- Latest 1 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1532375810565-92bc03598506?auto=format&fit=crop&w=400&q=80" alt="India">
+                            <span class="duration-small">01:05</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text india">INDIA 🇮🇳</span>
+                            <h3>Prime Minister Addresses Nation on Economic Growth</h3>
+                            <div class="meta">2h ago &bull; 5.2K views</div>
+                        </div>
+                    </div>
+                    <!-- Latest 2 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=400&q=80" alt="Tech">
+                            <span class="duration-small">01:40</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text tech">TECH 🚀</span>
+                            <h3>AI Startups Disrupt Traditional Job Markets</h3>
+                            <div class="meta">3h ago &bull; 9.1K views</div>
+                        </div>
+                    </div>
+                    <!-- Latest 3 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=400&q=80" alt="Business">
+                            <span class="duration-small">02:10</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text business">BUSINESS 💰</span>
+                            <h3>Stock Market Sees Record High Opening</h3>
+                            <div class="meta">4h ago &bull; 11K views</div>
+                        </div>
+                    </div>
+                    <!-- Latest 4 -->
+                    <div class="video-card">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1529107336181-e2cca851080e?auto=format&fit=crop&w=400&q=80" alt="World">
+                            <span class="duration-small">02:30</span>
+                            <button class="play-hover"><svg width="16" height="16" viewBox="0 0 24 24" fill="white" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                        </div>
+                        <div class="card-info">
+                            <span class="category-text world">WORLD 🌍</span>
+                            <h3>Global Leaders Meet for Climate Summit</h3>
+                            <div class="meta">5h ago &bull; 7.8K views</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Pulse -->
+        <section class="video-row-section">
+            <div class="section-header">
+                <div class="header-left-title">
+                    <div class="red-line"></div>
+                    <h2>Market Pulse</h2>
+                </div>
+                <div class="header-right-controls">
+                    <a href="#" class="view-all-link">View Detailed Market Analysis &rarr;</a>
+                </div>
+            </div>
+            
+            <div class="market-pulse-container">
+                <div class="market-card">
+                    <span class="market-name">Sensex</span>
+                    <span class="market-value">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                        +1.8%
+                    </span>
+                </div>
+                <div class="market-card">
+                    <span class="market-name">Nifty</span>
+                    <span class="market-value">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                        +1.6%
+                    </span>
+                </div>
+                <div class="market-card">
+                    <span class="market-name">Nasdaq</span>
+                    <span class="market-value">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                        +2.1%
+                    </span>
+                </div>
+                <div class="market-card">
+                    <span class="market-name">Bitcoin</span>
+                    <span class="market-value">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                        +3.4%
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Explained Section -->
+        <section class="video-row-section">
+            <div class="section-header">
+                <div class="header-left-title">
+                    <div class="red-line"></div>
+                    <h2>Explained Simply</h2>
+                </div>
+                <div class="header-right-controls">
+                    <a href="#" class="view-all-link">Watch More Explainers &rarr;</a>
+                </div>
+            </div>
+            
+            <div class="explained-grid">
+                <!-- Explainer 1 -->
+                <div class="explained-card">
+                    <div class="explained-thumb">
+                        <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=80" alt="Inflation">
+                        <button class="play-hover"><svg width="24" height="24" viewBox="0 0 24 24" fill="white" style="margin-left:4px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                    </div>
+                    <div class="explained-info">
+                        <h3>What Is Inflation & Why It Matters Right Now</h3>
+                        <p>A simplified breakdown of how inflation impacts your daily life, investments, and future financial decisions.</p>
+                    </div>
+                </div>
+                <!-- Explainer 2 -->
+                <div class="explained-card">
+                    <div class="explained-thumb">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80" alt="AI">
+                        <button class="play-hover"><svg width="24" height="24" viewBox="0 0 24 24" fill="white" style="margin-left:4px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+                    </div>
+                    <div class="explained-info">
+                        <h3>Why AI Is Replacing Jobs Faster Than Expected</h3>
+                        <p>Understanding the real impact of AI disruption in under 2 minutes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-banner">
+            <h2>Stay Ahead. Stay Informed.</h2>
+            <p>Get real-time video news updates delivered in under 60 seconds. No noise. Just clarity.</p>
             <div class="cta-buttons">
-                <a href="#collections" class="btn btn-primary">EXPLORE COLLECTION</a>
-                <a href="#custom-experience" class="btn btn-secondary">BOOK CUSTOM DESIGN</a>
+                <button class="btn-primary">Subscribe Now</button>
+                <button class="btn-secondary">Enable Notifications</button>
             </div>
-        </main>
+        </section>
 
-        <a href="#collections" class="scroll-indicator" aria-label="Scroll down">
-            <div class="mouse-icon"><div class="wheel"></div></div>
-            <span>SCROLL TO EXPLORE</span>
-        </a>
-    </div>
+        <!-- App CTA -->
+        <section class="cta-banner app-cta">
+            <h2>Watch Anywhere. Anytime.</h2>
+            <p>Experience WATCH WIRE on mobile with faster updates, personalized feeds, and real-time alerts.</p>
+            <div class="cta-buttons">
+                <button class="btn-primary">Download App (Coming Soon)</button>
+            </div>
+        </section>
 
-    <!-- WHY OMBRÉ (Unified Responsive Section) -->
-    <section class="section section-padded" id="why-ombre">
-        <div class="container text-center">
-            <h2 class="section-title">Why Choose Ombré</h2>
-            <div class="sep-line center-line"></div>
-            <div class="usp-grid">
-                <div class="usp-item">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="gold-icon" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 2l3 6 4-3-2 6 5 2-6 3 1 6-5-4-5 4 1-6-6-3 5-2-2-6 4 3 3-6z" />
-                    </svg>
-                    <h4>Handcrafted with Love</h4>
-                    <p>Precision and care in every stitch.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-text">WATCH WIRE</div>
+                    <div class="logo-subtext">SEE THE NEWS. DON'T READ IT.</div>
                 </div>
-                <div class="usp-item">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="gold-icon" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="3" y="3" width="18" height="18" rx="2" />
-                        <path d="M3 9h18" />
-                        <path d="M9 21V9" />
-                        <path d="M15 21V9" />
-                    </svg>
-                    <h4>Premium Fabrics</h4>
-                    <p>Finest materials sourced responsibly.</p>
+                <div class="footer-premium-line">
+                    👉 "Built for the modern viewer. Designed for speed."
                 </div>
-                <div class="usp-item">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="gold-icon" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M10 21V9a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v12" />
-                        <path d="M7 21h10" />
-                        <path d="M4 11h16" />
-                        <path d="M12 7V3" />
-                    </svg>
-                    <h4>Custom Designs</h4>
-                    <p>Tailored exclusively to your style.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                    <a href="#" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                    <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
                 </div>
-                <div class="usp-item">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="gold-icon" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="10" />
-                        <path d="M12 8v4l3 3" />
-                    </svg>
-                    <h4>Made in India</h4>
-                    <p>Celebrating local craftsmanship.</p>
-                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Latest News</a></li>
+                    <li><a href="#">Trending</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Live News</a></li>
+                    <li><a href="#">Watchlist</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">India</a></li>
+                    <li><a href="#">World</a></li>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">Technology</a></li>
+                    <li><a href="#">Markets</a></li>
+                    <li><a href="#">Sports</a></li>
+                    <li><a href="#">Entertainment</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Advertise With Us</a></li>
+                    <li><a href="#">Partnerships</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Legal & Contact</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Disclaimer</a></li>
+                    <li style="margin-top: 0.5rem;"><a href="mailto:support@watchwire.news">support@watchwire.news</a></li>
+                    <li><a href="mailto:partnerships@watchwire.news">partnerships@watchwire.news</a></li>
+                </ul>
             </div>
         </div>
-    </section>
-
-    <!-- COLLECTION PREVIEW SECTION -->
-    <section class="section section-padded bg-dark-secondary" id="collections">
-        <div class="container text-center">
-            <h2 class="section-title">Curated Collections</h2>
-            <p class="section-subtext">Designed for every moment — from everyday elegance to grandest celebrations.</p>
-            <div class="collection-row">
-                <div class="col-card">
-                    <div class="col-img-wrapper">
-                        <img src="couture_gold_1777292977097.png" alt="Festive Edit">
-                        <div class="col-hover"><a href="#">View Collection &rarr;</a></div>
-                    </div>
-                    <h3>Festive Edit</h3>
-                </div>
-                <div class="col-card">
-                    <div class="col-img-wrapper">
-                        <img src="couture_purple_1777292956648.png" alt="Wedding Couture">
-                        <div class="col-hover"><a href="#">View Collection &rarr;</a></div>
-                    </div>
-                    <h3>Wedding Couture</h3>
-                </div>
-                <div class="col-card">
-                    <div class="col-img-wrapper">
-                        <img src="couture_green_1777292940936.png" alt="Everyday Luxury">
-                        <div class="col-hover"><a href="#">View Collection &rarr;</a></div>
-                    </div>
-                    <h3>Everyday Luxury</h3>
-                </div>
-                <div class="col-card">
-                    <div class="col-img-wrapper">
-                        <img src="sample.png" alt="Limited Pieces">
-                        <div class="col-hover"><a href="#">View Collection &rarr;</a></div>
-                    </div>
-                    <h3>Limited Pieces</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SIGNATURE PIECE SECTION -->
-    <section class="section signature-section" id="signature">
-        <div class="split-container">
-            <div class="split-image-container">
-                <img src="hero section background.png" alt="Regal Layers" class="split-img">
-            </div>
-            <div class="split-content">
-                <h2 class="section-title">Regal Layers</h2>
-                <div class="sep-line"></div>
-                <p class="section-text">Crafted for your most timeless moments.<br>Every thread tells a story of heritage, elegance, and detail.</p>
-                <a href="#collections" class="btn btn-secondary mt-2">Explore This Look</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- CUSTOM DESIGN EXPERIENCE -->
-    <section class="section section-padded" id="custom-experience">
-        <div class="container text-center">
-            <h2 class="section-title text-gold">Design Your Dream Outfit</h2>
-            <p class="section-subtext text-muted-gold">From idea to creation — we bring your vision to life.</p>
-            <div class="steps-row">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h4>Share Your Inspiration</h4>
-                </div>
-                <div class="step-line"></div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h4>Get Personal Consultation</h4>
-                </div>
-                <div class="step-line"></div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h4>Crafted Just For You</h4>
-                </div>
-            </div>
-            <div class="mt-4">
-                <a href="https://wa.me/917906755171" class="btn btn-primary" target="_blank">Start Your Custom Order</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- FEATURED LOOKBOOK -->
-    <section class="section section-padded bg-dark-secondary" id="lookbook">
-        <div class="container text-center">
-            <h2 class="section-title">Crafted for the Spotlight</h2>
-            <p class="section-subtext">A glimpse into our finest creations.</p>
-            <div class="lookbook-grid">
-                <div class="look-img"><img src="couture_green_1777292940936.png" class="zoom-hover" alt="Lookbook 1"></div>
-                <div class="look-img"><img src="couture_gold_1777292977097.png" class="zoom-hover" alt="Lookbook 2"></div>
-                <div class="look-img"><img src="couture_purple_1777292956648.png" class="zoom-hover" alt="Lookbook 3"></div>
-                <div class="look-img"><img src="sample.png" class="zoom-hover" alt="Lookbook 4"></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- BRAND STORY -->
-    <section class="section brand-story" id="story">
-        <div class="container text-center">
-            <img src="logo.png" class="story-crest" alt="Brand Crest">
-            <h2 class="section-title">A Story of Craft & Culture</h2>
-            <div class="sep-line center-line"></div>
-            <p class="section-text mx-auto" style="max-width: 600px;">
-                Ombré by Ayushi is more than a label — it is a celebration of artistry, tradition, and modern femininity.<br><br>
-                Each design blends timeless heritage with contemporary elegance, crafted for women who carry both grace and strength.
-            </p>
-        </div>
-    </section>
-
-    <!-- INSTAGRAM SECTION -->
-    <section class="section section-padded" id="instagram">
-        <div class="container text-center">
-            <h2 class="section-title">Follow Our Journey</h2>
-            <p class="section-subtext">Real women. Real elegance. Real stories.</p>
-            <div class="insta-row">
-                <div class="insta-img"><img src="sample.png" alt="Insta 1"></div>
-                <div class="insta-img"><img src="couture_purple_1777292956648.png" alt="Insta 2"></div>
-                <div class="insta-img"><img src="couture_gold_1777292977097.png" alt="Insta 3"></div>
-                <div class="insta-img"><img src="couture_green_1777292940936.png" alt="Insta 4"></div>
-            </div>
-            <div class="mt-3">
-                <a href="https://www.instagram.com/ombrebyaayushii/" target="_blank" class="btn btn-secondary">Follow on Instagram &rarr;</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS -->
-    <section class="section section-padded bg-dark-secondary" id="testimonials">
-        <div class="container text-center">
-            <h2 class="section-title">Loved by Women Who Value Elegance</h2>
-            <div class="sep-line center-line"></div>
-            <div class="testi-row">
-                <div class="testi-card">
-                    <p>“The detailing is just beautiful… felt like royalty.”</p>
-                    <span class="text-gold">- Client Review</span>
-                </div>
-                <div class="testi-card">
-                    <p>“Custom outfit fit perfectly. Worth every penny.”</p>
-                    <span class="text-gold">- Client Review</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT / FOOTER -->
-    <footer class="footer-section" id="contact">
-        <div class="container text-center">
-            <h2 class="section-title text-gold">Let’s Create Something Beautiful Together</h2>
-            <div class="contact-details mt-3">
-                <p>📍 Studio: Agra, India</p>
-                <p>📩 Email: hello@ombrebyayushi.com</p>
-                <p>📞 WhatsApp: +91 7906755171</p>
-            </div>
-            <div class="social-links mt-2">
-                <a href="https://www.instagram.com/ombrebyaayushii/" target="_blank" aria-label="Instagram">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                    </svg>
-                </a>
-            </div>
-            <div class="footer-ctas mt-3">
-                <a href="mailto:hello@ombrebyayushi.com" class="btn btn-primary">Email Us</a>
-                <a href="https://wa.me/917906755171" class="btn btn-secondary" target="_blank">Chat on WhatsApp</a>
-            </div>
-        </div>
-        <div class="footer-bottom text-center">
-            <p>&copy; 2026 OMBRÉ BY AYUSHI. All Rights Reserved.</p>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 <strong>WATCH WIRE</strong>. All rights reserved.</p>
+            <p>Delivering news at the speed of now.</p>
         </div>
     </footer>
 
